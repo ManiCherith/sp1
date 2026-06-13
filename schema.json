@@ -1,0 +1,10 @@
+{
+  "target_domain": "string",
+  "module_name": "string",
+  "timestamp": "ISO-8601 Timestamp",
+  "status": "success | error",
+  "data": {
+    "type": "subdomain_list | dns_records | netblocks",
+    "artifacts": []
+  }
+}
